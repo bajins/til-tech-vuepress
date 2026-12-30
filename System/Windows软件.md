@@ -106,6 +106,7 @@
 * [https://github.com/matrix-org](https://github.com/matrix-org)
     * [https://gitlab.matrix.org/matrix-org](https://gitlab.matrix.org/matrix-org)
     * [https://github.com/vector-im](https://github.com/vector-im)
+    * [https://github.com/vector-im/element-web](https://github.com/vector-im/element-web)
 * [https://github.com/GetStream](https://github.com/GetStream)
 * [https://github.com/RocketChat](https://github.com/RocketChat)
 * [https://github.com/TrevorAttema/OTGMessenger](https://github.com/TrevorAttema/OTGMessenger)
@@ -148,9 +149,6 @@
 - Instagram [https://github.com/jigar-sable/instagram-mern](https://github.com/jigar-sable/instagram-mern)
 - [https://github.com/Linen-dev](https://github.com/Linen-dev)
 - [https://github.com/lensterxyz/lenster](https://github.com/lensterxyz/lenster)
-- 微信机器人 [https://github.com/ljc545w/comwechatrobot](https://github.com/ljc545w/comwechatrobot)
-- 聊天客户端 [https://github.com/vector-im/element-web](https://github.com/vector-im/element-web)
-- 微信机器人 [https://github.com/wechatferry/wechatferry](https://github.com/wechatferry/wechatferry)
 
 
 **Telegram**
@@ -207,7 +205,6 @@
 + [https://www.hottg.com](https://www.hottg.com)
 + 群组导航bot [https://t.me/zh_groups_bot](https://t.me/zh_groups_bot)
 + [https://t.me/hao1234bot](https://t.me/hao1234bot)
-+ 资源频道搜索 [http://www.sssoou.com](http://www.sssoou.com)
 + [Telegram群组/频道/机器人推荐](https://www.newlearner.site/2018/10/19/telegram-group/channel/bot.html)
 + [Telegram一份更完整的群组推荐，包含社群/频道/机器人](https://blog.liyuans.com/archives/telegram-recommendation.html)
 
@@ -1447,6 +1444,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
     * [https://github.com/ashaduri/gsmartcontrol](https://github.com/ashaduri/gsmartcontrol)
     * [https://sourceforge.net/projects/gsmartcontrol](https://sourceforge.net/projects/gsmartcontrol)
     * [https://github.com/edisionnano/QDiskInfo](https://github.com/edisionnano/QDiskInfo)
+* AS SSD Benchmark [https://www.alex-is.de/PHP/fusion/infusions/downloads/downloads.php](https://www.alex-is.de/PHP/fusion/infusions/downloads/downloads.php)
 * [https://github.com/Seagate/openSeaChest](https://github.com/Seagate/openSeaChest)
 * [https://github.com/microsoft/diskspd](https://github.com/microsoft/diskspd)
 * [https://github.com/AnalogJ/scrutiny](https://github.com/AnalogJ/scrutiny)
@@ -1678,8 +1676,8 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 开源软件 [https://meta.appinn.net/t/topic/21676](https://meta.appinn.net/t/topic/21676)
 * 通知栏背词 [https://github.com/uahh/toastfish](https://github.com/uahh/toastfish)
 * 微信备份 [https://github.com/git-jiadong/wechatdatabackup](https://github.com/git-jiadong/wechatdatabackup)
-* 文件转换 [https://github.com/tichau/fileconverter](https://github.com/tichau/fileconverter)
 * 多开微信 [https://github.com/wfql1024/multiwechatmanager](https://github.com/wfql1024/multiwechatmanager)
+* 文件转换 [https://github.com/tichau/fileconverter](https://github.com/tichau/fileconverter)
 * 番茄钟 [https://github.com/vladelaina/catime](https://github.com/vladelaina/catime)
 * 磁盘恢复 [https://www.r-studio.com/zhcn](https://www.r-studio.com/zhcn)
 * 电子书阅读器 [https://github.com/troyeguo/koodo-reader](https://github.com/troyeguo/koodo-reader)

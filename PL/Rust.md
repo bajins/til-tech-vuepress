@@ -25,6 +25,8 @@
         + [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
     + [https://github.com/TaKO8Ki/awesome-alternatives-in-rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust)
     + [https://github.com/google/anneal](https://github.com/google/anneal)
+    + 链接器 [https://github.com/rui314/mold](https://github.com/rui314/mold)
+    + [https://github.com/wild-linker/wild](https://github.com/wild-linker/wild)
 + [https://github.com/rust-lang-cn](https://github.com/rust-lang-cn)
 + [https://github.com/rust-lang-nursery](https://github.com/rust-lang-nursery)
     + [https://rust-lang-nursery.github.io/rust-cookbook](https://rust-lang-nursery.github.io/rust-cookbook)

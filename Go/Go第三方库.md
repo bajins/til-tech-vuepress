@@ -315,6 +315,8 @@
 * 工作流 [https://github.com/j3ssie/osmedeus](https://github.com/j3ssie/osmedeus)
 * 堆外哈希表 [https://github.com/glycerine/offheap](https://github.com/glycerine/offheap)
 * 分析编译文件 [https://github.com/Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer)
+* 排版 [https://github.com/go-text/typesetting](https://github.com/go-text/typesetting)
+* 矢量绘图 [https://github.com/tdewolff/canvas](https://github.com/tdewolff/canvas)
 
 
 
@@ -338,6 +340,7 @@
 - 压缩算法库 [https://github.com/klauspost/compress](https://github.com/klauspost/compress)
 - 快速压缩 [https://github.com/golang/snappy](https://github.com/golang/snappy)
 - [https://github.com/knadh/stuffbin](https://github.com/knadh/stuffbin)
+- [https://github.com/andybalholm/brotli](https://github.com/andybalholm/brotli)
 - 延迟模拟 [https://github.com/kffl/speedbump](https://github.com/kffl/speedbump)
 - 序列化格式 [https://github.com/inkeliz/karmem](https://github.com/inkeliz/karmem)
 - 代码生成 [https://github.com/hofstadter-io/hof](https://github.com/hofstadter-io/hof)
@@ -410,7 +413,6 @@
 
 - [https://github.com/go-session](https://github.com/go-session)
 - 流媒体服务 [https://github.com/langhuihui/monibuca](https://github.com/langhuihui/monibuca)
-- 游戏引擎 [https://github.com/hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten)
 - 终端样式 [https://github.com/ttacon/chalk](https://github.com/ttacon/chalk)
 - 数据脱敏 [https://github.com/bytedance/godlp](https://github.com/bytedance/godlp)
 - 分布式框架 [https://github.com/serviceweaver/weaver](https://github.com/serviceweaver/weaver)

@@ -289,19 +289,11 @@
 * [https://github.com/alfredbirk/go-to-next-change](https://github.com/alfredbirk/go-to-next-change)
 * 协作 [https://github.com/MicrosoftDocs/live-share](https://github.com/MicrosoftDocs/live-share)
 * [https://github.com/njpanderson/push](https://github.com/njpanderson/push) 类似于jet brains的`Deployment Automatic Upload`
-* AI [https://github.com/timkmecl/chatgpt-vscode](https://github.com/timkmecl/chatgpt-vscode)
-* [https://github.com/mpociot/chatgpt-vscode](https://github.com/mpociot/chatgpt-vscode)
-* [https://github.com/tzmartin/stablecode-vscode](https://github.com/tzmartin/stablecode-vscode)
-* [https://github.com/continuedev/continue](https://github.com/continuedev/continue)
-* [https://github.com/cline/cline](https://github.com/cline/cline)
-* [https://github.com/Sitoi/ai-commit](https://github.com/Sitoi/ai-commit)
-* [https://github.com/git-ai-project/git-ai](https://github.com/git-ai-project/git-ai)
 * 配色 [https://github.com/nealmckee/penumbra](https://github.com/nealmckee/penumbra)
 * 禁用规则 [https://github.com/lvjiaxuan/vscode-eslint-disable](https://github.com/lvjiaxuan/vscode-eslint-disable)
 * 前端提示 [https://github.com/Simon-He95/vscode-common-intellisense](https://github.com/Simon-He95/vscode-common-intellisense)
 * [https://github.com/Simon-He95/common-intellisense](https://github.com/Simon-He95/common-intellisense)
 * CSS Flex与Grid布局 [https://github.com/xutao-o/css-flex-code](https://github.com/xutao-o/css-flex-code)
-
 
 
 - [https://github.com/Serpen/VBS-VSCode](https://github.com/Serpen/VBS-VSCode)
@@ -311,7 +303,6 @@
 - VSCode主题 [https://vscodethemes.com](https://vscodethemes.com)
 - 音频预览 [https://github.com/sukumo28/vscode-audio-preview](https://github.com/sukumo28/vscode-audio-preview)
 - 协作编辑 [https://github.com/kermanx/p2p-live-share](https://github.com/kermanx/p2p-live-share)
-- AI编程 [https://github.com/roovetgit/roo-cline](https://github.com/roovetgit/roo-cline)
 
 
 **translate-var**

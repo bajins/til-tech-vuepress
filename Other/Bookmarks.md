@@ -448,6 +448,7 @@
 * [https://github.com/mootdx/mootdx](https://github.com/mootdx/mootdx)
 * [https://github.com/sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X)
 * [https://github.com/rootSunc/CNEquity](https://github.com/rootSunc/CNEquity)
+* [https://github.com/openGildata/WarrenQ-F1](https://github.com/openGildata/WarrenQ-F1)
 * AI量化交易 [https://github.com/charliedream1/ai_quant_trade](https://github.com/charliedream1/ai_quant_trade)
 * 投资干货合集 [https://news.futunn.com/news-topics/127](https://news.futunn.com/news-topics/127)
 

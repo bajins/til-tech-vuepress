@@ -5,6 +5,7 @@
 
 ## Flag
 
+* 电影制作 [https://github.com/anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)
 
 
 
@@ -111,6 +112,7 @@
 + 游戏 [https://github.com/paulonteri/play-game-with-computer-vision](https://github.com/paulonteri/play-game-with-computer-vision)
 + [https://github.com/Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab)
 + 技能合集 [https://github.com/yaojingang/yao-open-skills](https://github.com/yaojingang/yao-open-skills)
++ [https://github.com/nekomeowww/skills](https://github.com/nekomeowww/skills)
 + 技能超集 [https://github.com/JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills)
 + [https://github.com/Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 + [https://github.com/partme-ai/full-stack-skills](https://github.com/partme-ai/full-stack-skills)

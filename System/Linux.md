@@ -132,6 +132,7 @@
 * 回收站 [https://github.com/andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
 * 下载网站内容 [https://github.com/Skallwar/suckit](https://github.com/Skallwar/suckit)
 * GRUB主题 [https://github.com/Aleph1-9012/Sidonia](https://github.com/Aleph1-9012/Sidonia)
+* 系统监视器 [https://github.com/Sherlock-Holo/system-monitor](https://github.com/Sherlock-Holo/system-monitor)
 
 
 
