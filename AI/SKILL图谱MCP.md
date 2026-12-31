@@ -111,6 +111,8 @@
 + 科学家 [https://github.com/K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 + 游戏 [https://github.com/paulonteri/play-game-with-computer-vision](https://github.com/paulonteri/play-game-with-computer-vision)
 + [https://github.com/Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab)
++ [https://github.com/0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
++ 营销 [https://github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
 + 技能合集 [https://github.com/yaojingang/yao-open-skills](https://github.com/yaojingang/yao-open-skills)
 + [https://github.com/nekomeowww/skills](https://github.com/nekomeowww/skills)
 + 技能超集 [https://github.com/JackyST0/awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills)

@@ -617,6 +617,7 @@ string &operator+(const string& A,const string& B) //cpp
 * [https://github.com/c3er/mdview](https://github.com/c3er/mdview)
 * [https://github.com/ssnangua/ColorTxt](https://github.com/ssnangua/ColorTxt)
 * [https://github.com/byxiaozhi/Typedown](https://github.com/byxiaozhi/Typedown)
+* [https://github.com/CrazyFigure/NoteBoard](https://github.com/CrazyFigure/NoteBoard)
 * MarkPad [https://github.com/Code52/DownmarkerWPF](https://github.com/Code52/DownmarkerWPF)
 * [https://github.com/MacDownApp/macdown](https://github.com/MacDownApp/macdown)
 * ~~[https://github.com/brrd/abricotine](https://github.com/brrd/abricotine)~~

@@ -28,6 +28,7 @@
 * User-Agent正则 [https://github.com/ua-parser/uap-core](https://github.com/ua-parser/uap-core)
 * 匿名跟踪测试 [https://firstpartysimulator.org](https://firstpartysimulator.org)
 * [https://github.com/libredirect](https://github.com/libredirect)
+* [https://github.com/yt1988/who-are-you](https://github.com/yt1988/who-are-you)
 
 
 - [ERR_UNSAFE_PORT浏览器安全端口问题无法访问的解决方案](https://blog.csdn.net/kjcxmx/article/details/118122483)
@@ -127,6 +128,7 @@
 * [https://github.com/zerox-dg/moon](https://github.com/zerox-dg/moon)
 * 浏览器精简 [https://github.com/corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser)
 * 隐私浏览器 [https://github.com/botswin/BotBrowser](https://github.com/botswin/BotBrowser)
+* [https://github.com/adryfish/fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium)
 * macOS浏览器 [https://github.com/nook-browser/Nook](https://github.com/nook-browser/Nook)
 * Tiddly浏览 [https://github.com/tiddlywiki/tiddlydesktop](https://github.com/tiddlywiki/tiddlydesktop)
 * 浏览器引擎 [https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project](https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project)
@@ -180,9 +182,6 @@ chrome://flags/#enable-parallel-downloading
 --disable-background-networking //禁用后台联网检查更新
 --enable-potentially-annoying-security-features //各种安全优化
 ```
-
-
-
 
 
 ## DevTools
@@ -256,9 +255,6 @@ chrome://flags/#enable-parallel-downloading
 
 
 
-
-
-
 ## HeadlessBrowser
 
 > `Headless Browser`(无头的浏览器)是没有图形用户界面(GUI)的web浏览器，通常是通过编程或命令行界面来控制的
@@ -286,12 +282,15 @@ chrome://flags/#enable-parallel-downloading
 * [https://github.com/normal-computing/fuji-web](https://github.com/normal-computing/fuji-web)
 * [https://github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)
 * AI操作浏览器 [https://github.com/citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+* [https://github.com/yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+* [https://github.com/OliverWalker1122/Cabin](https://github.com/OliverWalker1122/Cabin)
 * [https://github.com/browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS)
 * [https://github.com/aeonfun/opendia](https://github.com/aeonfun/opendia)
 * [https://github.com/nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)
 * [https://github.com/jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
 * [https://github.com/Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 * [https://github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+* [https://github.com/sleepinginsummer/agent-browser-cli](https://github.com/sleepinginsummer/agent-browser-cli)
 * [https://github.com/web-infra-dev/midscene](https://github.com/web-infra-dev/midscene)
     * ~~[https://github.com/bytedance/ui-tars](https://github.com/bytedance/ui-tars)~~
 * [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)

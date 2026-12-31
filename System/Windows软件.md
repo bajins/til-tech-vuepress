@@ -196,6 +196,7 @@
     * [https://freenode.net](https://freenode.net)
     * [https://webchat.freenode.net](https://webchat.freenode.net)
 * [https://github.com/AndySkaura/mifun-storage](https://github.com/AndySkaura/mifun-storage)
+* 本地缓存提取 [https://github.com/gongfpp/tg-cache-lens](https://github.com/gongfpp/tg-cache-lens)
 
 
 + 搜索 [https://github.com/tgscan-dev/tgscan](https://github.com/tgscan-dev/tgscan)
@@ -437,6 +438,7 @@
     * [https://sourceforge.net/projects/mpv-player-windows](https://sourceforge.net/projects/mpv-player-windows)
     * [https://github.com/hooke007/MPV_lazy](https://github.com/hooke007/MPV_lazy)
     * [https://github.com/diana7127/mpv.net-DW](https://github.com/diana7127/mpv.net-DW)
+    * [https://github.com/WhiteBr1ck/MyPlayerGO](https://github.com/WhiteBr1ck/MyPlayerGO)
 * Kodi [https://github.com/xbmc](https://github.com/xbmc)
     * [https://kodi.tv/download](https://kodi.tv/download)
 * powerDVD
@@ -476,6 +478,7 @@
 * 音乐播放 [https://github.com/BlackHatDevX/openspot-music-app](https://github.com/BlackHatDevX/openspot-music-app)
 * [https://github.com/zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2)
 * [https://github.com/losses/rune](https://github.com/losses/rune)
+* [https://github.com/XiangZi7/MiraiPlayer](https://github.com/XiangZi7/MiraiPlayer)
 * 网易云播放 [https://github.com/qier222/yesplaymusic](https://github.com/qier222/yesplaymusic)
 * 酷狗 [https://github.com/MoeKoeMusic/MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic)
 
@@ -934,6 +937,7 @@
 * [Office 2013-2024 C2R Install](https://msfree.su/index.php?threads/498)
 * [https://github.com/farag2/Office](https://github.com/farag2/Office)
 * [https://github.com/ELY-Open-Source](https://github.com/ELY-Open-Source)
+* [https://github.com/Jamailar/Weave-Office](https://github.com/Jamailar/Weave-Office)
 
 
 + Office 卸载支持工具 [https://outlookdiagnostics.azureedge.net/sarasetup/SetupProd_OffScrub.exe](https://outlookdiagnostics.azureedge.net/sarasetup/SetupProd_OffScrub.exe)
@@ -1032,14 +1036,16 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 粘贴到文件 [https://github.com/huiyadanli/PasteEx](https://github.com/huiyadanli/PasteEx)
 * [http://clipdiary.com](http://clipdiary.com)
 * 同步剪贴板 [https://github.com/Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade)
+* 剪贴板工具 [https://github.com/slackdays/clipboard](https://github.com/slackdays/clipboard)
+* 剪贴板管理 [https://github.com/saumsy/Macboard](https://github.com/saumsy/Macboard)
+* [https://github.com/ayangweb/ecopaste](https://github.com/ayangweb/ecopaste)
+* [https://github.com/slackadays/clipboard](https://github.com/slackadays/clipboard)
+* [https://github.com/Clearelk/FloatingClipboard](https://github.com/Clearelk/FloatingClipboard)
+* [https://github.com/mimimaster/Cliply](https://github.com/mimimaster/Cliply)
 
 
 - [https://copiedapp.com](https://copiedapp.com)
 - [一个实用的剪贴板小工具——TimeClip](https://www.devsong.org/article/127)
-- 剪贴板工具 [https://github.com/slackdays/clipboard](https://github.com/slackdays/clipboard)
-- 剪贴板管理 [https://github.com/saumsy/Macboard](https://github.com/saumsy/Macboard)
-- 剪贴板管理 [https://github.com/ayangweb/ecopaste](https://github.com/ayangweb/ecopaste)
-- 剪贴板管理 [https://github.com/slackadays/clipboard](https://github.com/slackadays/clipboard)
 
 
 
@@ -1148,6 +1154,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://github.com/mirrorx-desktop/mirrorx](https://github.com/mirrorx-desktop/mirrorx)
 * [https://github.com/mremoteng/mremoteng](https://github.com/mremoteng/mremoteng)
 * [https://github.com/LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+* [https://github.com/Peteroooooooo/remote-control](https://github.com/Peteroooooooo/remote-control)
 
 
 - ScreenWings 反截屏
@@ -1404,12 +1411,12 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://www.authenticid.com/products/identity-pass](https://www.authenticid.com/products/identity-pass)
 * [https://github.com/hazcod/enpass-cli](https://github.com/hazcod/enpass-cli)
 * [https://github.com/OpenKeyring/oak-keyring](https://github.com/OpenKeyring/oak-keyring)
-* 密码管理 [https://github.com/padloc/padloc](https://github.com/padloc/padloc)
-* 密码管理 [https://github.com/biox/pa](https://github.com/biox/pa)
-* 密码管理 [https://github.com/saumitralohokare/you-shall-pass](https://github.com/saumitralohokare/you-shall-pass)
-* 密码管理 [https://github.com/gopasspw/gopass](https://github.com/gopasspw/gopass)
-* 密码管理 [https://github.com/Kunzisoft/KeePassDX](https://github.com/Kunzisoft/KeePassDX)
-* 密码管理器 [https://github.com/protonpass](https://github.com/protonpass)
+* [https://github.com/padloc/padloc](https://github.com/padloc/padloc)
+* [https://github.com/biox/pa](https://github.com/biox/pa)
+* [https://github.com/saumitralohokare/you-shall-pass](https://github.com/saumitralohokare/you-shall-pass)
+* [https://github.com/gopasspw/gopass](https://github.com/gopasspw/gopass)
+* [https://github.com/Kunzisoft/KeePassDX](https://github.com/Kunzisoft/KeePassDX)
+* [https://github.com/protonpass](https://github.com/protonpass)
 
 
 
@@ -1565,6 +1572,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
     * [https://github.com/scribusproject/scribus](https://github.com/scribusproject/scribus)
 * [https://www.softwareok.com/?seite=Freeware/DesktopOK](https://www.softwareok.com/?seite=Freeware/DesktopOK)
 * [https://github.com/DayuanJiang/PecoFence](https://github.com/DayuanJiang/PecoFence)
+* [https://github.com/perfree/deskglaze](https://github.com/perfree/deskglaze)
 * 窗口管理 [https://github.com/LGUG2Z/komorebi](https://github.com/LGUG2Z/komorebi)
 * [https://github.com/glzr-io/glazewm](https://github.com/glzr-io/glazewm)
 * [https://github.com/agent-kilo/jwno](https://github.com/agent-kilo/jwno)

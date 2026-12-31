@@ -730,6 +730,10 @@ cargo rustc --release -- -Clink-args="-Wl,--subsystem,windows"
 - 网络管理 [https://github.com/zibebe/networkmanager-rs](https://github.com/zibebe/networkmanager-rs)
 - 多行文本 [https://github.com/pop-os/cosmic-text](https://github.com/pop-os/cosmic-text)
 - 字体 [https://github.com/razrfalcon/fontdb](https://github.com/razrfalcon/fontdb)
+- 数据库连接池 [https://github.com/sfackler/r2d2](https://github.com/sfackler/r2d2)
+- [https://github.com/ivanceras/r2d2-sqlite](https://github.com/ivanceras/r2d2-sqlite)
+- [https://github.com/rusqlite/rusqlite](https://github.com/rusqlite/rusqlite)
+- [https://github.com/rust-postgres/rust-postgres](https://github.com/rust-postgres/rust-postgres)
 
 
 * [https://github.com/rusthub-org](https://github.com/rusthub-org)

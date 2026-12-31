@@ -182,6 +182,7 @@
 - [https://github.com/alex-oos/ai-wechat-bot](https://github.com/alex-oos/ai-wechat-bot)
 - [https://github.com/sourcepro5/WeChatAgent](https://github.com/sourcepro5/WeChatAgent)
 - [https://github.com/thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
+- [https://github.com/lich0821/WeChatFerry](https://github.com/lich0821/WeChatFerry)
 - [调试PC端微信内置浏览器](https://mp.weixin.qq.com/s/WZR4HXwM1PEz4nEeMCejWQ)
 - [调试PC端微信内置浏览器](http://jioho.gitee.io/blog/工具/调试PC端微信内置浏览器.html)
 - ["调戏" 微信PC端浏览器内置浏览器](https://juejin.cn/post/6844904082314887182)

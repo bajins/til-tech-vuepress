@@ -27,6 +27,7 @@
 * Lenovo Hotkeys [https://apps.microsoft.com/detail/9pcmmnb260tx](https://apps.microsoft.com/detail/9pcmmnb260tx)
 * 证书检测 [https://github.com/claude-boucher/CheckCA2023](https://github.com/claude-boucher/CheckCA2023)
 * Windows系统退款 [https://en.refund4freedom.org](https://en.refund4freedom.org)
+* NVIDIA GPU 解锁器 [https://github.com/physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
 
 

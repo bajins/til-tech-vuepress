@@ -463,6 +463,7 @@ ssh -L 3458:localhost:3458 root@你的服务器IP
 * [https://github.com/nyakang/nyaterm](https://github.com/nyakang/nyaterm)
 * [https://github.com/AnalyseDeCircuit/oxideterm](https://github.com/AnalyseDeCircuit/oxideterm)
 * [https://github.com/t8y2/motty](https://github.com/t8y2/motty)
+* [https://github.com/TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell)
 * [https://github.com/TermoraDev/termora](https://github.com/TermoraDev/termora)
 * [https://github.com/wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)
 * [https://github.com/binaricat/Netcatty](https://github.com/binaricat/Netcatty)
